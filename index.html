@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d19">
+  <title>Happy New Year, Mahi ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">✦</span> A LITTLE NEW YEAR MAGIC</div>
+    <div class="year-pill">2027 <span>✧</span></div>
+  </header>
+
+  <main>
+    <nav class="progress" aria-label="Pages">
+      <button class="step active" data-page="0"><span>01</span> The Wish</button>
+      <i></i>
+      <button class="step" data-page="1"><span>02</span> Little Moments</button>
+      <i></i>
+      <button class="step" data-page="2"><span>03</span> A Note for You</button>
+    </nav>
+
+    <section class="page active" id="page-0">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="sparkle">✧</span> A fresh chapter begins <span class="sparkle">✧</span></div>
+        <h1>Happy New<br><em>Year, Mahi.</em></h1>
+        <p class="intro">May this year bring you beautiful surprises, peaceful days, big smiles, and countless reasons to feel proud.</p>
+        <button class="primary" id="startBtn">Open your little surprise <span>↗</span></button>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-photo"><img src="mahi-4.webp" alt="Mahi at a celebration"></div>
+        <div class="floating-note note-top">a year of ✨</div>
+        <div class="floating-note note-bottom">new memories ♡</div>
+        <span class="star s1">✦</span><span class="star s2">✧</span><span class="star s3">✦</span>
+      </div>
+    </section>
+
+    <section class="page" id="page-1">
+      <div class="section-heading">
+        <div class="eyebrow">A FEW FRAMES TO KEEP</div>
+        <h2>Little moments,<br><em>lovely memories.</em></h2>
+        <p>Some moments deserve a place in the new year, too.</p>
+      </div>
+      <div class="gallery">
+        <button class="photo-card tall" data-photo="1"><img src="mahi-1.webp" alt="Mahi in a yellow outfit"><span>01 <b>Golden hour</b></span></button>
+        <button class="photo-card" data-photo="2"><img src="mahi-2.webp" alt="Mahi visiting a temple"><span>02 <b>Little adventures</b></span></button>
+        <button class="photo-card" data-photo="3"><img src="mahi-3.webp" alt="Mahi in a festive outfit"><span>03 <b>Festive glow</b></span></button>
+        <button class="photo-card" data-photo="4"><img src="mahi-5.webp" alt="Mahi beside a flower display"><span>04 <b>Soft memories</b></span></button>
+      </div>
+      <p class="gallery-hint">Tap a picture to see it bigger ✦</p>
+    </section>
+
+    <section class="page" id="page-2">
+      <div class="letter-wrap">
+        <div class="letter-kicker">A SMALL NOTE FOR THE NEW YEAR</div>
+        <div class="letter-icon">✉</div>
+        <h2>Dear Mahi,</h2>
+        <div class="letter-text">
+          <p>As the calendar turns, I hope life gives you more moments that make you pause and smile.</p>
+          <p>May your plans find their way, your efforts turn into achievements, and your ordinary days become unexpectedly wonderful.</p>
+          <p>Keep being curious, keep finding reasons to laugh, and never stop making memories worth looking back on.</p>
+        </div>
+        <div class="signoff">Wishing you the brightest year ahead, <span>✨</span></div>
+        <div class="signature">Happy New Year!</div>
+        <button class="primary replay" id="replayBtn">Replay the surprise ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>MADE WITH GOOD WISHES</span><span>✦</span><span>2027</span></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close" id="closeLightbox" aria-label="Close">×</button>
+    <button class="lightbox-arrow prev" id="prevPhoto" aria-label="Previous photo">‹</button>
+    <img id="lightboxImg" src="" alt="Expanded memory">
+    <button class="lightbox-arrow next" id="nextPhoto" aria-label="Next photo">›</button>
+    <div class="lightbox-count" id="lightboxCount"></div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
